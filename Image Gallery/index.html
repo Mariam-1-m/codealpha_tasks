@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Gallery</title>
+    <link rel="stylesheet" href="/css/all.css">
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+    <div class="container">
+
+<div class="header">
+    <h2>My Gallery</h2>
+   <ul>
+    <a href="index.html"><li>Home</li></a>
+    <a href="favourites.html"><li>favourites</li></a>
+    <a href="Albums.html"><li>albums</li></a>
+   </ul> 
+</div>
+
+        <!-- <h2 class="title">My Gallery</h2> -->
+        <form action="" class="searchBar">
+            <input type="text" placeholder="Search...">
+            <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+
+        <div class="clickableFilters">
+            
+        </div>
+
+        <div class="content">
+            <div>
+               <div class="btns">
+                <button class="downloadBtn"><i class=" fa-solid fa-download"></i></button>
+                <button class="loveBtn"><i class=" fa-regular fa-heart fa-beat" style="color: #9c0202;"></i></button>
+                </div>
+                <img src="/images/Baixar.jfif" alt="">
+            </div>
+            
+    
+    </div>
+    <div class="albumOverlay">
+        <button class="AlbumCloseBtn" onclick="closeAlbumOverlay()"><i class="fa-solid fa-xmark"></i></button>
+   <label for="">Choose Album</label>
+    <select class="albumContent">
+
+    </select>
+    <button class="okBtn" onclick="confirm()">OK</button>
+</div>
+
+    <div class="overlay">
+
+    
+    <div class="imageDetails">
+
+
+            <button class="closeBtn" ><i class="fa-solid fa-xmark"></i> </button>
+
+            <div class="detailsContent">
+
+                <div class="btnDiv" >
+                    <button class="prevBtn"><i class="fa-solid fa-angle-left"></i></button>
+                </div>
+                <div class="image">
+                    <!-- <img src="/images/download (12).jfif"  alt=""> -->
+                </div>
+                <div class="btnDiv">
+                    <button class="nextBtn"><i class="fa-solid fa-angle-right"></i></button>
+                </div>
+            </div>
+            <div>
+
+            </div>
+        </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
